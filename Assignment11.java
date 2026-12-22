@@ -1,8 +1,4 @@
-// write a code to implement multilevel inheritance
 
-// • Base class (Person): Stores name and age, with a method to set them.
- //  • Intermediate class (Employee): Inherits from Person and stores empId, with a method to set it.
-  // • Derived class (Manager): Inherits from Employee, stores teamSize, //adds a setter for it, and implements display() to print name, age, empId, //and teamSize       separated by spaces.
 
 import java.io.*;
 class Person{
