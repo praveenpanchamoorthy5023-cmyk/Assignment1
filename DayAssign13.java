@@ -1,5 +1,5 @@
 
-//Create a base class for employees with a method to calculate salary. Create two subclasses for full-time and part-time employees that override //this method with their own pay logic. In your main method, store objects of both subclasses in a base-class array and print each employee's  //salary using a loop.
+// virtual method
 
 import java.io.*;
 class Employees{
@@ -34,10 +34,7 @@ e2.salary(200000);
 }
 }
 
-
-//Write a Java program to demonstrate an abstract method
-// by building a Bank Interest Calculator for different account types (SavingsAccount and CurrentAccount)
-// using a parent BankAccount reference.
+// Abstract method
 
 import java.io.*;
 abstract class Bank{
