@@ -1,8 +1,4 @@
 // implement static data and static methods using custom requirement
-
-
-
-
 import java.io.*;
 class Counter{
 static int count=10;
